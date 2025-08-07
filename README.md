@@ -1,1 +1,1 @@
-# waste_management_project
+# salary prediction
